@@ -5,26 +5,26 @@
   "pick_count": 6,
   "bonus_count": 1,
   "low_high_split": 21,
-  "generated_at": "2026-11-27T20:06:50.926034",
-  "total_draws": 2158,
+  "generated_at": "2026-12-01T00:11:52.089745",
+  "total_draws": 2159,
   "latest_draw": {
-    "number": 2158,
-    "date": "2026-11-26",
+    "number": 2159,
+    "date": "2026-11-30",
     "numbers": [
-      5,
-      13,
-      15,
-      23,
-      27,
-      42
+      24,
+      32,
+      33,
+      34,
+      36,
+      40
     ],
-    "bonus": 16,
+    "bonus": 43,
     "bonuses": [
-      16
+      43
     ]
   },
   "date_range": {
     "from": "2000-10-05",
-    "to": "2026-11-26"
+    "to": "2026-11-30"
   }
 }
