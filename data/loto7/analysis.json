@@ -1,198 +1,198 @@
 {
   "frequency": {
-    "total_draws": 706,
-    "expected": 133.6,
+    "total_draws": 707,
+    "expected": 133.8,
     "numbers": {
       "1": {
         "count": 132,
-        "rate": 18.7,
-        "deviation": -1.6
+        "rate": 18.67,
+        "deviation": -1.8
       },
       "2": {
         "count": 116,
-        "rate": 16.43,
-        "deviation": -17.6
+        "rate": 16.41,
+        "deviation": -17.8
       },
       "3": {
         "count": 126,
-        "rate": 17.85,
-        "deviation": -7.6
+        "rate": 17.82,
+        "deviation": -7.8
       },
       "4": {
         "count": 140,
-        "rate": 19.83,
-        "deviation": 6.4
+        "rate": 19.8,
+        "deviation": 6.2
       },
       "5": {
         "count": 119,
-        "rate": 16.86,
-        "deviation": -14.6
+        "rate": 16.83,
+        "deviation": -14.8
       },
       "6": {
         "count": 132,
-        "rate": 18.7,
-        "deviation": -1.6
+        "rate": 18.67,
+        "deviation": -1.8
       },
       "7": {
         "count": 135,
-        "rate": 19.12,
-        "deviation": 1.4
+        "rate": 19.09,
+        "deviation": 1.2
       },
       "8": {
-        "count": 137,
-        "rate": 19.41,
-        "deviation": 3.4
+        "count": 138,
+        "rate": 19.52,
+        "deviation": 4.2
       },
       "9": {
         "count": 153,
-        "rate": 21.67,
-        "deviation": 19.4
+        "rate": 21.64,
+        "deviation": 19.2
       },
       "10": {
         "count": 134,
-        "rate": 18.98,
-        "deviation": 0.4
+        "rate": 18.95,
+        "deviation": 0.2
       },
       "11": {
         "count": 136,
-        "rate": 19.26,
-        "deviation": 2.4
+        "rate": 19.24,
+        "deviation": 2.2
       },
       "12": {
-        "count": 123,
-        "rate": 17.42,
-        "deviation": -10.6
+        "count": 124,
+        "rate": 17.54,
+        "deviation": -9.8
       },
       "13": {
         "count": 148,
-        "rate": 20.96,
-        "deviation": 14.4
+        "rate": 20.93,
+        "deviation": 14.2
       },
       "14": {
         "count": 135,
-        "rate": 19.12,
-        "deviation": 1.4
+        "rate": 19.09,
+        "deviation": 1.2
       },
       "15": {
-        "count": 156,
-        "rate": 22.1,
-        "deviation": 22.4
+        "count": 157,
+        "rate": 22.21,
+        "deviation": 23.2
       },
       "16": {
         "count": 121,
-        "rate": 17.14,
-        "deviation": -12.6
+        "rate": 17.11,
+        "deviation": -12.8
       },
       "17": {
-        "count": 138,
-        "rate": 19.55,
-        "deviation": 4.4
+        "count": 139,
+        "rate": 19.66,
+        "deviation": 5.2
       },
       "18": {
         "count": 134,
-        "rate": 18.98,
-        "deviation": 0.4
+        "rate": 18.95,
+        "deviation": 0.2
       },
       "19": {
         "count": 122,
-        "rate": 17.28,
-        "deviation": -11.6
+        "rate": 17.26,
+        "deviation": -11.8
       },
       "20": {
         "count": 123,
-        "rate": 17.42,
-        "deviation": -10.6
+        "rate": 17.4,
+        "deviation": -10.8
       },
       "21": {
-        "count": 136,
-        "rate": 19.26,
-        "deviation": 2.4
+        "count": 137,
+        "rate": 19.38,
+        "deviation": 3.2
       },
       "22": {
         "count": 141,
-        "rate": 19.97,
-        "deviation": 7.4
+        "rate": 19.94,
+        "deviation": 7.2
       },
       "23": {
         "count": 133,
-        "rate": 18.84,
-        "deviation": -0.6
+        "rate": 18.81,
+        "deviation": -0.8
       },
       "24": {
         "count": 129,
-        "rate": 18.27,
-        "deviation": -4.6
+        "rate": 18.25,
+        "deviation": -4.8
       },
       "25": {
         "count": 116,
-        "rate": 16.43,
-        "deviation": -17.6
+        "rate": 16.41,
+        "deviation": -17.8
       },
       "26": {
         "count": 140,
-        "rate": 19.83,
-        "deviation": 6.4
+        "rate": 19.8,
+        "deviation": 6.2
       },
       "27": {
         "count": 131,
-        "rate": 18.56,
-        "deviation": -2.6
+        "rate": 18.53,
+        "deviation": -2.8
       },
       "28": {
         "count": 133,
-        "rate": 18.84,
-        "deviation": -0.6
+        "rate": 18.81,
+        "deviation": -0.8
       },
       "29": {
         "count": 139,
-        "rate": 19.69,
-        "deviation": 5.4
+        "rate": 19.66,
+        "deviation": 5.2
       },
       "30": {
         "count": 145,
-        "rate": 20.54,
-        "deviation": 11.4
+        "rate": 20.51,
+        "deviation": 11.2
       },
       "31": {
-        "count": 138,
-        "rate": 19.55,
-        "deviation": 4.4
+        "count": 139,
+        "rate": 19.66,
+        "deviation": 5.2
       },
       "32": {
         "count": 137,
-        "rate": 19.41,
-        "deviation": 3.4
+        "rate": 19.38,
+        "deviation": 3.2
       },
       "33": {
         "count": 117,
-        "rate": 16.57,
-        "deviation": -16.6
+        "rate": 16.55,
+        "deviation": -16.8
       },
       "34": {
         "count": 147,
-        "rate": 20.82,
-        "deviation": 13.4
+        "rate": 20.79,
+        "deviation": 13.2
       },
       "35": {
         "count": 142,
-        "rate": 20.11,
-        "deviation": 8.4
+        "rate": 20.08,
+        "deviation": 8.2
       },
       "36": {
         "count": 142,
-        "rate": 20.11,
-        "deviation": 8.4
+        "rate": 20.08,
+        "deviation": 8.2
       },
       "37": {
-        "count": 116,
-        "rate": 16.43,
-        "deviation": -17.6
+        "count": 117,
+        "rate": 16.55,
+        "deviation": -16.8
       }
     },
     "top10": [
       {
         "number": 15,
-        "count": 156
+        "count": 157
       },
       {
         "number": 9,
@@ -238,7 +238,7 @@
       },
       {
         "number": 12,
-        "count": 123
+        "count": 124
       },
       {
         "number": 20,
@@ -261,15 +261,15 @@
         "count": 117
       },
       {
+        "number": 37,
+        "count": 117
+      },
+      {
         "number": 2,
         "count": 116
       },
       {
         "number": 25,
-        "count": 116
-      },
-      {
-        "number": 37,
         "count": 116
       }
     ]
@@ -344,7 +344,7 @@
       },
       {
         "number": 16,
-        "count": 28
+        "count": 29
       },
       {
         "number": 7,
@@ -362,17 +362,17 @@
   },
   "consecutive": {
     "draws_with_consecutive": 521,
-    "total_draws": 706,
-    "rate": 73.8,
+    "total_draws": 707,
+    "rate": 73.7,
     "average_per_draw": 1.15,
     "distribution": {
       "0": {
-        "count": 185,
-        "rate": 26.2
+        "count": 186,
+        "rate": 26.3
       },
       "1": {
         "count": 295,
-        "rate": 41.8
+        "rate": 41.7
       },
       "2": {
         "count": 168,
@@ -412,19 +412,19 @@
         "odd": 3,
         "even": 4,
         "count": 194,
-        "rate": 27.5
+        "rate": 27.4
       },
       {
         "odd": 4,
         "even": 3,
         "count": 230,
-        "rate": 32.6
+        "rate": 32.5
       },
       {
         "odd": 5,
         "even": 2,
-        "count": 117,
-        "rate": 16.6
+        "count": 118,
+        "rate": 16.7
       },
       {
         "odd": 6,
@@ -458,7 +458,7 @@
         "low": 2,
         "high": 5,
         "count": 117,
-        "rate": 16.6
+        "rate": 16.5
       },
       {
         "low": 3,
@@ -469,14 +469,14 @@
       {
         "low": 4,
         "high": 3,
-        "count": 219,
-        "rate": 31.0
+        "count": 220,
+        "rate": 31.1
       },
       {
         "low": 5,
         "high": 2,
         "count": 112,
-        "rate": 15.9
+        "rate": 15.8
       },
       {
         "low": 6,
@@ -496,25 +496,25 @@
     "groups": [
       {
         "name": "1-9",
-        "count": 1190,
+        "count": 1191,
         "rate": 24.1,
         "expected_rate": 24.3
       },
       {
         "name": "10-19",
-        "count": 1347,
+        "count": 1350,
         "rate": 27.3,
         "expected_rate": 27.0
       },
       {
         "name": "20-29",
-        "count": 1321,
+        "count": 1322,
         "rate": 26.7,
         "expected_rate": 27.0
       },
       {
         "name": "30-37",
-        "count": 1084,
+        "count": 1086,
         "rate": 21.9,
         "expected_rate": 21.6
       }
@@ -529,12 +529,12 @@
       },
       {
         "tail": 1,
-        "count": 542,
+        "count": 544,
         "rate": 11.0
       },
       {
         "tail": 2,
-        "count": 517,
+        "count": 518,
         "rate": 10.5
       },
       {
@@ -549,7 +549,7 @@
       },
       {
         "tail": 5,
-        "count": 533,
+        "count": 534,
         "rate": 10.8
       },
       {
@@ -559,12 +559,12 @@
       },
       {
         "tail": 7,
-        "count": 520,
+        "count": 522,
         "rate": 10.5
       },
       {
         "tail": 8,
-        "count": 404,
+        "count": 405,
         "rate": 8.2
       },
       {
@@ -599,6 +599,11 @@
         "ratio": 1.4
       },
       {
+        "number": 21,
+        "count": 8,
+        "ratio": 1.4
+      },
+      {
         "number": 25,
         "count": 8,
         "ratio": 1.4
@@ -622,14 +627,13 @@
         "number": 35,
         "count": 7,
         "ratio": 1.2
-      },
-      {
-        "number": 11,
-        "count": 7,
-        "ratio": 1.2
       }
     ],
     "cold": [
+      {
+        "number": 19,
+        "count": 2
+      },
       {
         "number": 27,
         "count": 2
@@ -639,7 +643,7 @@
         "count": 3
       },
       {
-        "number": 19,
+        "number": 7,
         "count": 3
       },
       {
@@ -647,15 +651,11 @@
         "count": 3
       },
       {
-        "number": 37,
-        "count": 3
-      },
-      {
         "number": 4,
         "count": 4
       },
       {
-        "number": 7,
+        "number": 5,
         "count": 4
       },
       {
@@ -677,23 +677,23 @@
       "2": 3,
       "3": 8,
       "4": 4,
-      "5": 5,
-      "6": 6,
-      "7": 4,
+      "5": 4,
+      "6": 5,
+      "7": 3,
       "8": 6,
       "9": 5,
       "10": 6,
       "11": 7,
-      "12": 5,
+      "12": 6,
       "13": 4,
       "14": 6,
       "15": 7,
       "16": 7,
       "17": 5,
       "18": 5,
-      "19": 3,
+      "19": 2,
       "20": 5,
-      "21": 7,
+      "21": 8,
       "22": 9,
       "23": 8,
       "24": 9,
@@ -703,13 +703,13 @@
       "28": 7,
       "29": 4,
       "30": 5,
-      "31": 6,
+      "31": 7,
       "32": 4,
       "33": 3,
       "34": 7,
       "35": 7,
       "36": 9,
-      "37": 3
+      "37": 4
     }
   },
   "intervals": {
@@ -717,71 +717,71 @@
       "1": {
         "avg_interval": 5.3,
         "max_interval": 21,
-        "current_interval": 4,
+        "current_interval": 5,
         "overdue": false
       },
       "2": {
         "avg_interval": 6.1,
         "max_interval": 22,
-        "current_interval": 5,
+        "current_interval": 6,
         "overdue": false
       },
       "3": {
         "avg_interval": 5.6,
         "max_interval": 20,
-        "current_interval": 0,
+        "current_interval": 1,
         "overdue": false
       },
       "4": {
         "avg_interval": 5.0,
         "max_interval": 23,
-        "current_interval": 1,
+        "current_interval": 2,
         "overdue": false
       },
       "5": {
         "avg_interval": 5.9,
         "max_interval": 25,
-        "current_interval": 4,
+        "current_interval": 5,
         "overdue": false
       },
       "6": {
         "avg_interval": 5.3,
         "max_interval": 21,
-        "current_interval": 7,
-        "overdue": false
+        "current_interval": 8,
+        "overdue": true
       },
       "7": {
         "avg_interval": 5.3,
         "max_interval": 22,
-        "current_interval": 1,
+        "current_interval": 2,
         "overdue": false
       },
       "8": {
         "avg_interval": 5.1,
         "max_interval": 34,
-        "current_interval": 6,
+        "current_interval": 0,
         "overdue": false
       },
       "9": {
         "avg_interval": 4.6,
         "max_interval": 20,
-        "current_interval": 0,
+        "current_interval": 1,
         "overdue": false
       },
       "10": {
         "avg_interval": 5.2,
         "max_interval": 30,
-        "current_interval": 8,
+        "current_interval": 9,
         "overdue": true
       },
       "11": {
         "avg_interval": 5.2,
         "max_interval": 27,
-        "current_interval": 1,
+        "current_interval": 2,
         "overdue": false
       },
       "12": {
-        "avg_interval": 5.8,
+        "avg_interval": 5.7,
         "max_interval": 28,
         "current_interval": 0,
         "overdue": false
@@ -789,49 +789,49 @@
       "13": {
         "avg_interval": 4.7,
         "max_interval": 24,
-        "current_interval": 5,
+        "current_interval": 6,
         "overdue": false
       },
       "14": {
         "avg_interval": 5.2,
         "max_interval": 19,
-        "current_interval": 2,
+        "current_interval": 3,
         "overdue": false
       },
       "15": {
         "avg_interval": 4.5,
         "max_interval": 35,
-        "current_interval": 3,
+        "current_interval": 0,
         "overdue": false
       },
       "16": {
         "avg_interval": 5.8,
         "max_interval": 31,
-        "current_interval": 2,
+        "current_interval": 3,
         "overdue": false
       },
       "17": {
         "avg_interval": 5.1,
         "max_interval": 23,
-        "current_interval": 13,
-        "overdue": true
+        "current_interval": 0,
+        "overdue": false
       },
       "18": {
         "avg_interval": 5.0,
         "max_interval": 25,
-        "current_interval": 14,
+        "current_interval": 15,
         "overdue": true
       },
       "19": {
         "avg_interval": 5.6,
         "max_interval": 24,
-        "current_interval": 22,
+        "current_interval": 23,
         "overdue": true
       },
       "20": {
         "avg_interval": 5.7,
         "max_interval": 25,
-        "current_interval": 14,
+        "current_interval": 15,
         "overdue": true
       },
       "21": {
@@ -843,130 +843,130 @@
       "22": {
         "avg_interval": 5.0,
         "max_interval": 20,
-        "current_interval": 7,
-        "overdue": false
+        "current_interval": 8,
+        "overdue": true
       },
       "23": {
         "avg_interval": 5.3,
         "max_interval": 38,
-        "current_interval": 5,
+        "current_interval": 6,
         "overdue": false
       },
       "24": {
         "avg_interval": 5.5,
         "max_interval": 28,
-        "current_interval": 5,
+        "current_interval": 6,
         "overdue": false
       },
       "25": {
         "avg_interval": 6.0,
         "max_interval": 33,
-        "current_interval": 0,
+        "current_interval": 1,
         "overdue": false
       },
       "26": {
         "avg_interval": 5.0,
         "max_interval": 25,
-        "current_interval": 3,
+        "current_interval": 4,
         "overdue": false
       },
       "27": {
         "avg_interval": 5.3,
         "max_interval": 22,
-        "current_interval": 15,
+        "current_interval": 16,
         "overdue": true
       },
       "28": {
         "avg_interval": 5.3,
         "max_interval": 45,
-        "current_interval": 2,
+        "current_interval": 3,
         "overdue": false
       },
       "29": {
         "avg_interval": 5.1,
         "max_interval": 21,
-        "current_interval": 7,
-        "overdue": false
+        "current_interval": 8,
+        "overdue": true
       },
       "30": {
         "avg_interval": 4.9,
         "max_interval": 28,
-        "current_interval": 0,
+        "current_interval": 1,
         "overdue": false
       },
       "31": {
         "avg_interval": 5.1,
         "max_interval": 21,
-        "current_interval": 1,
+        "current_interval": 0,
         "overdue": false
       },
       "32": {
         "avg_interval": 5.1,
         "max_interval": 25,
-        "current_interval": 9,
+        "current_interval": 10,
         "overdue": true
       },
       "33": {
         "avg_interval": 6.0,
         "max_interval": 28,
-        "current_interval": 13,
+        "current_interval": 14,
         "overdue": true
       },
       "34": {
         "avg_interval": 4.8,
         "max_interval": 22,
-        "current_interval": 1,
+        "current_interval": 2,
         "overdue": false
       },
       "35": {
         "avg_interval": 5.0,
         "max_interval": 23,
-        "current_interval": 0,
+        "current_interval": 1,
         "overdue": false
       },
       "36": {
         "avg_interval": 4.9,
         "max_interval": 18,
-        "current_interval": 2,
+        "current_interval": 3,
         "overdue": false
       },
       "37": {
-        "avg_interval": 6.0,
+        "avg_interval": 5.9,
         "max_interval": 29,
-        "current_interval": 2,
+        "current_interval": 0,
         "overdue": false
       }
     },
     "overdue_top5": [
       {
         "number": 19,
-        "current": 22,
+        "current": 23,
         "avg": 5.6,
-        "ratio": 3.9
-      },
-      {
-        "number": 27,
-        "current": 15,
-        "avg": 5.3,
-        "ratio": 2.9
+        "ratio": 4.1
       },
       {
         "number": 18,
-        "current": 14,
+        "current": 15,
         "avg": 5.0,
-        "ratio": 2.8
+        "ratio": 3.0
       },
       {
-        "number": 17,
-        "current": 13,
-        "avg": 5.1,
-        "ratio": 2.6
+        "number": 27,
+        "current": 16,
+        "avg": 5.3,
+        "ratio": 3.0
       },
       {
         "number": 20,
-        "current": 14,
+        "current": 15,
         "avg": 5.7,
-        "ratio": 2.5
+        "ratio": 2.7
+      },
+      {
+        "number": 33,
+        "current": 14,
+        "avg": 6.0,
+        "ratio": 2.4
       }
     ],
     "intervals": {
@@ -2013,7 +2013,8 @@
         5,
         7,
         8,
-        1
+        1,
+        7
       ],
       "9": [
         3,
@@ -2563,7 +2564,8 @@
         3,
         16,
         3,
-        6
+        6,
+        1
       ],
       "13": [
         12,
@@ -3005,6 +3007,7 @@
         5,
         4,
         3,
+        4,
         4
       ],
       "16": [
@@ -3266,7 +3269,8 @@
         5,
         2,
         6,
-        3
+        3,
+        14
       ],
       "18": [
         1,
@@ -3785,7 +3789,8 @@
         10,
         2,
         1,
-        5
+        5,
+        1
       ],
       "22": [
         13,
@@ -5140,6 +5145,7 @@
         7,
         2,
         9,
+        2,
         2
       ],
       "32": [
@@ -5947,47 +5953,48 @@
         8,
         18,
         3,
-        13
+        13,
+        3
       ]
     },
     "current": {
-      "1": 4,
-      "2": 5,
-      "3": 0,
-      "4": 1,
-      "5": 4,
-      "6": 7,
-      "7": 1,
-      "8": 6,
-      "9": 0,
-      "10": 8,
-      "11": 1,
+      "1": 5,
+      "2": 6,
+      "3": 1,
+      "4": 2,
+      "5": 5,
+      "6": 8,
+      "7": 2,
+      "8": 0,
+      "9": 1,
+      "10": 9,
+      "11": 2,
       "12": 0,
-      "13": 5,
-      "14": 2,
-      "15": 3,
-      "16": 2,
-      "17": 13,
-      "18": 14,
-      "19": 22,
-      "20": 14,
+      "13": 6,
+      "14": 3,
+      "15": 0,
+      "16": 3,
+      "17": 0,
+      "18": 15,
+      "19": 23,
+      "20": 15,
       "21": 0,
-      "22": 7,
-      "23": 5,
-      "24": 5,
-      "25": 0,
-      "26": 3,
-      "27": 15,
-      "28": 2,
-      "29": 7,
-      "30": 0,
-      "31": 1,
-      "32": 9,
-      "33": 13,
-      "34": 1,
-      "35": 0,
-      "36": 2,
-      "37": 2
+      "22": 8,
+      "23": 6,
+      "24": 6,
+      "25": 1,
+      "26": 4,
+      "27": 16,
+      "28": 3,
+      "29": 8,
+      "30": 1,
+      "31": 0,
+      "32": 10,
+      "33": 14,
+      "34": 2,
+      "35": 1,
+      "36": 3,
+      "37": 0
     }
   },
   "carryover": {
@@ -6005,8 +6012,8 @@
       },
       {
         "overlap": 2,
-        "count": 192,
-        "rate": 27.2
+        "count": 193,
+        "rate": 27.3
       },
       {
         "overlap": 3,
@@ -6044,12 +6051,12 @@
       {
         "range": "88-117",
         "count": 179,
-        "rate": 25.4
+        "rate": 25.3
       },
       {
         "range": "118-147",
-        "count": 296,
-        "rate": 41.9
+        "count": 297,
+        "rate": 42.0
       },
       {
         "range": "148-177",
@@ -6319,7 +6326,7 @@
     "12": [
       {
         "number": 12,
-        "count": 17
+        "count": 18
       },
       {
         "number": 18,
@@ -6348,7 +6355,7 @@
           15
         ],
         "count": 38,
-        "ratio": 1.71
+        "ratio": 1.7
       },
       {
         "pair": [
@@ -6503,6 +6510,6 @@
         "ratio": 1.39
       }
     ],
-    "pair_expected": 22.26126126126126
+    "pair_expected": 22.292792792792792
   }
 }
