@@ -6,27 +6,27 @@
     "pick_count": 6,
     "bonus_count": 1,
     "low_high_split": 21,
-    "generated_at": "2026-12-12T04:23:06.650172",
-    "total_draws": 2162,
+    "generated_at": "2026-12-15T08:48:50.272334",
+    "total_draws": 2163,
     "latest_draw": {
-      "number": 2162,
-      "date": "2026-12-10",
+      "number": 2163,
+      "date": "2026-12-14",
       "numbers": [
-        3,
-        7,
-        10,
+        5,
+        15,
         21,
-        23,
-        43
+        27,
+        36,
+        40
       ],
-      "bonus": 32,
+      "bonus": 38,
       "bonuses": [
-        32
+        38
       ]
     },
     "date_range": {
       "from": "2000-10-05",
-      "to": "2026-12-10"
+      "to": "2026-12-14"
     }
   },
   "summary": {
@@ -41,9 +41,9 @@
           "miss": 43
         },
         "odd_even_matches": 16,
-        "sum_range_matches": 17,
+        "sum_range_matches": 18,
         "total": 49,
-        "avg_match": 0.57,
+        "avg_match": 0.59,
         "best_match": 3
       },
       "cold_rebound": {
@@ -51,13 +51,13 @@
           "perfect": 0,
           "excellent": 0,
           "good": 3,
-          "close": 12,
-          "miss": 34
+          "close": 11,
+          "miss": 35
         },
-        "odd_even_matches": 10,
-        "sum_range_matches": 18,
+        "odd_even_matches": 9,
+        "sum_range_matches": 17,
         "total": 49,
-        "avg_match": 0.96,
+        "avg_match": 0.92,
         "best_match": 3
       },
       "balanced": {
@@ -65,13 +65,13 @@
           "perfect": 0,
           "excellent": 0,
           "good": 0,
-          "close": 7,
-          "miss": 42
+          "close": 8,
+          "miss": 41
         },
-        "odd_even_matches": 12,
-        "sum_range_matches": 19,
+        "odd_even_matches": 11,
+        "sum_range_matches": 20,
         "total": 49,
-        "avg_match": 0.61,
+        "avg_match": 0.63,
         "best_match": 2
       },
       "center_cluster": {
@@ -82,8 +82,8 @@
           "close": 6,
           "miss": 43
         },
-        "odd_even_matches": 12,
-        "sum_range_matches": 17,
+        "odd_even_matches": 11,
+        "sum_range_matches": 18,
         "total": 49,
         "avg_match": 0.55,
         "best_match": 2
@@ -93,13 +93,13 @@
           "perfect": 0,
           "excellent": 0,
           "good": 1,
-          "close": 11,
-          "miss": 37
+          "close": 10,
+          "miss": 38
         },
         "odd_even_matches": 12,
-        "sum_range_matches": 17,
+        "sum_range_matches": 18,
         "total": 49,
-        "avg_match": 0.82,
+        "avg_match": 0.78,
         "best_match": 3
       },
       "contrarian": {
@@ -107,17 +107,202 @@
           "perfect": 0,
           "excellent": 0,
           "good": 2,
-          "close": 13,
-          "miss": 34
+          "close": 12,
+          "miss": 35
         },
-        "odd_even_matches": 14,
+        "odd_even_matches": 15,
         "sum_range_matches": 17,
         "total": 49,
-        "avg_match": 0.84,
+        "avg_match": 0.8,
         "best_match": 3
       }
     },
     "recent": [
+      {
+        "generated_at": "2026-12-11T04:32:54.890330",
+        "target_draw": 2163,
+        "based_on_draw": 2162,
+        "based_on_date": "2026-12-10",
+        "themes": {
+          "hot_pursuit": {
+            "numbers": [
+              6,
+              11,
+              14,
+              23,
+              37,
+              40
+            ],
+            "total": 131,
+            "score": 61.8,
+            "reasons": [
+              "11,14,23は直近ホット",
+              "6は出遅れ反発",
+              "23は前回引っ張り",
+              "奇偶バランス3:3",
+              "合計値が最適帯"
+            ]
+          },
+          "cold_rebound": {
+            "numbers": [
+              6,
+              16,
+              18,
+              19,
+              31,
+              37
+            ],
+            "total": 127,
+            "score": 60.89,
+            "reasons": [
+              "6,16,19,31は出遅れ反発",
+              "奇偶バランス3:3",
+              "合計値が最適帯"
+            ]
+          },
+          "balanced": {
+            "numbers": [
+              6,
+              15,
+              21,
+              23,
+              28,
+              38
+            ],
+            "total": 131,
+            "score": 48.39,
+            "reasons": [
+              "23は直近ホット",
+              "6は出遅れ反発",
+              "21,23は前回引っ張り",
+              "奇偶バランス3:3",
+              "合計値が最適帯"
+            ]
+          },
+          "center_cluster": {
+            "numbers": [
+              6,
+              11,
+              15,
+              23,
+              37,
+              43
+            ],
+            "total": 135,
+            "score": 75.73,
+            "reasons": [
+              "11,23は直近ホット",
+              "6は出遅れ反発",
+              "23,43は前回引っ張り",
+              "合計値が最適帯"
+            ]
+          },
+          "wildcard": {
+            "numbers": [
+              6,
+              11,
+              14,
+              19,
+              37,
+              43
+            ],
+            "total": 130,
+            "score": 52.0,
+            "reasons": [
+              "11,14は直近ホット",
+              "6,19は出遅れ反発",
+              "43は前回引っ張り",
+              "合計値が最適帯"
+            ]
+          },
+          "contrarian": {
+            "numbers": [
+              1,
+              11,
+              19,
+              26,
+              34,
+              37
+            ],
+            "total": 128,
+            "score": 36.92,
+            "reasons": [
+              "11は直近ホット",
+              "19は出遅れ反発",
+              "合計値が最適帯",
+              "34,37は誕生日圏外",
+              "連番なし（人が選ぶパターンを回避）",
+              "キリ番なし"
+            ]
+          }
+        },
+        "checked": true,
+        "actual": [
+          5,
+          15,
+          21,
+          27,
+          36,
+          40
+        ],
+        "results": {
+          "hot_pursuit": {
+            "matched_numbers": [
+              40
+            ],
+            "match_count": 1,
+            "odd_even_match": false,
+            "high_low_match": true,
+            "sum_range_match": true,
+            "grade": "miss"
+          },
+          "cold_rebound": {
+            "matched_numbers": [],
+            "match_count": 0,
+            "odd_even_match": false,
+            "high_low_match": false,
+            "sum_range_match": false,
+            "grade": "miss"
+          },
+          "balanced": {
+            "matched_numbers": [
+              15,
+              21
+            ],
+            "match_count": 2,
+            "odd_even_match": false,
+            "high_low_match": true,
+            "sum_range_match": true,
+            "grade": "close"
+          },
+          "center_cluster": {
+            "matched_numbers": [
+              15
+            ],
+            "match_count": 1,
+            "odd_even_match": false,
+            "high_low_match": true,
+            "sum_range_match": true,
+            "grade": "miss"
+          },
+          "wildcard": {
+            "matched_numbers": [],
+            "match_count": 0,
+            "odd_even_match": true,
+            "high_low_match": false,
+            "sum_range_match": true,
+            "grade": "miss"
+          },
+          "contrarian": {
+            "matched_numbers": [],
+            "match_count": 0,
+            "odd_even_match": true,
+            "high_low_match": true,
+            "sum_range_match": false,
+            "grade": "miss"
+          }
+        }
+      },
       {
         "generated_at": "2026-12-08T00:38:50.253231",
         "target_draw": 2162,
@@ -849,370 +1034,10 @@
             "grade": "miss"
           }
         }
-      },
-      {
-        "generated_at": "2026-11-23T22:47:27.694222",
-        "target_draw": 2158,
-        "based_on_draw": 2157,
-        "based_on_date": "2026-11-23",
-        "themes": {
-          "hot_pursuit": {
-            "numbers": [
-              4,
-              6,
-              11,
-              35,
-              37,
-              43
-            ],
-            "total": 136,
-            "score": 57.65,
-            "reasons": [
-              "4,6,11,35は直近ホット",
-              "43は出遅れ反発",
-              "合計値が最適帯"
-            ]
-          },
-          "cold_rebound": {
-            "numbers": [
-              3,
-              6,
-              17,
-              30,
-              33,
-              43
-            ],
-            "total": 132,
-            "score": 65.02,
-            "reasons": [
-              "6は直近ホット",
-              "3,30,33,43は出遅れ反発",
-              "合計値が最適帯"
-            ]
-          },
-          "balanced": {
-            "numbers": [
-              6,
-              11,
-              20,
-              33,
-              35,
-              43
-            ],
-            "total": 148,
-            "score": 49.55,
-            "reasons": [
-              "6,11,35は直近ホット",
-              "33,43は出遅れ反発",
-              "20は前回引っ張り",
-              "合計値が最適帯"
-            ]
-          },
-          "center_cluster": {
-            "numbers": [
-              2,
-              6,
-              11,
-              26,
-              35,
-              37
-            ],
-            "total": 117,
-            "score": 75.63,
-            "reasons": [
-              "6,11,35は直近ホット",
-              "奇偶バランス3:3",
-              "合計値が最適帯"
-            ]
-          },
-          "wildcard": {
-            "numbers": [
-              4,
-              6,
-              14,
-              25,
-              35,
-              43
-            ],
-            "total": 127,
-            "score": 54.14,
-            "reasons": [
-              "4,6,35は直近ホット",
-              "43は出遅れ反発",
-              "奇偶バランス3:3",
-              "合計値が最適帯"
-            ]
-          },
-          "contrarian": {
-            "numbers": [
-              4,
-              9,
-              11,
-              33,
-              35,
-              41
-            ],
-            "total": 133,
-            "score": 39.75,
-            "reasons": [
-              "4,9,11,35は直近ホット",
-              "33は出遅れ反発",
-              "合計値が最適帯",
-              "33,35,41は誕生日圏外",
-              "連番なし（人が選ぶパターンを回避）"
-            ]
-          }
-        },
-        "checked": true,
-        "actual": [
-          5,
-          13,
-          15,
-          23,
-          27,
-          42
-        ],
-        "results": {
-          "hot_pursuit": {
-            "matched_numbers": [],
-            "match_count": 0,
-            "odd_even_match": false,
-            "high_low_match": true,
-            "sum_range_match": true,
-            "grade": "miss"
-          },
-          "cold_rebound": {
-            "matched_numbers": [],
-            "match_count": 0,
-            "odd_even_match": false,
-            "high_low_match": true,
-            "sum_range_match": true,
-            "grade": "miss"
-          },
-          "balanced": {
-            "matched_numbers": [],
-            "match_count": 0,
-            "odd_even_match": false,
-            "high_low_match": true,
-            "sum_range_match": false,
-            "grade": "miss"
-          },
-          "center_cluster": {
-            "matched_numbers": [],
-            "match_count": 0,
-            "odd_even_match": false,
-            "high_low_match": true,
-            "sum_range_match": true,
-            "grade": "miss"
-          },
-          "wildcard": {
-            "matched_numbers": [],
-            "match_count": 0,
-            "odd_even_match": false,
-            "high_low_match": true,
-            "sum_range_match": true,
-            "grade": "miss"
-          },
-          "contrarian": {
-            "matched_numbers": [],
-            "match_count": 0,
-            "odd_even_match": true,
-            "high_low_match": true,
-            "sum_range_match": true,
-            "grade": "miss"
-          }
-        }
       }
     ]
   },
   "entries": [
-    {
-      "generated_at": "2026-06-22T16:08:55.681822",
-      "target_draw": 2114,
-      "based_on_draw": 2113,
-      "based_on_date": "2026-06-22",
-      "themes": {
-        "hot_pursuit": {
-          "numbers": [
-            5,
-            8,
-            18,
-            28,
-            36,
-            43
-          ],
-          "total": 138,
-          "score": 72.28,
-          "reasons": [
-            "8,18,28,36,43は直近ホット",
-            "5,36は前回引っ張り",
-            "合計値が最適帯"
-          ]
-        },
-        "cold_rebound": {
-          "numbers": [
-            13,
-            14,
-            16,
-            22,
-            23,
-            29
-          ],
-          "total": 117,
-          "score": 70.58,
-          "reasons": [
-            "13,14,16,22,23は出遅れ反発",
-            "奇偶バランス3:3",
-            "合計値が最適帯"
-          ]
-        },
-        "balanced": {
-          "numbers": [
-            5,
-            8,
-            18,
-            21,
-            42,
-            43
-          ],
-          "total": 137,
-          "score": 52.4,
-          "reasons": [
-            "8,18,43は直近ホット",
-            "5,42は前回引っ張り",
-            "奇偶バランス3:3",
-            "合計値が最適帯"
-          ]
-        },
-        "center_cluster": {
-          "numbers": [
-            8,
-            18,
-            21,
-            24,
-            27,
-            43
-          ],
-          "total": 141,
-          "score": 82.71,
-          "reasons": [
-            "8,18,43は直近ホット",
-            "奇偶バランス3:3",
-            "合計値が最適帯"
-          ]
-        },
-        "wildcard": {
-          "numbers": [
-            8,
-            16,
-            18,
-            23,
-            27,
-            43
-          ],
-          "total": 135,
-          "score": 60.78,
-          "reasons": [
-            "8,18,43は直近ホット",
-            "16,23は出遅れ反発",
-            "奇偶バランス3:3",
-            "合計値が最適帯"
-          ]
-        },
-        "contrarian": {
-          "numbers": [
-            1,
-            8,
-            21,
-            23,
-            39,
-            43
-          ],
-          "total": 135,
-          "score": 40.34,
-          "reasons": [
-            "8,43は直近ホット",
-            "23は出遅れ反発",
-            "合計値が最適帯",
-            "39,43は誕生日圏外",
-            "連番なし（人が選ぶパターンを回避）",
-            "キリ番なし"
-          ]
-        }
-      },
-      "checked": true,
-      "actual": [
-        2,
-        16,
-        20,
-        21,
-        23,
-        33
-      ],
-      "results": {
-        "hot_pursuit": {
-          "matched_numbers": [],
-          "match_count": 0,
-          "odd_even_match": false,
-          "high_low_match": false,
-          "sum_range_match": false,
-          "grade": "miss"
-        },
-        "cold_rebound": {
-          "matched_numbers": [
-            16,
-            23
-          ],
-          "match_count": 2,
-          "odd_even_match": true,
-          "high_low_match": false,
-          "sum_range_match": true,
-          "grade": "close"
-        },
-        "balanced": {
-          "matched_numbers": [
-            21
-          ],
-          "match_count": 1,
-          "odd_even_match": true,
-          "high_low_match": true,
-          "sum_range_match": false,
-          "grade": "miss"
-        },
-        "center_cluster": {
-          "matched_numbers": [
-            21
-          ],
-          "match_count": 1,
-          "odd_even_match": true,
-          "high_low_match": false,
-          "sum_range_match": false,
-          "grade": "miss"
-        },
-        "wildcard": {
-          "matched_numbers": [
-            16,
-            23
-          ],
-          "match_count": 2,
-          "odd_even_match": true,
-          "high_low_match": false,
-          "sum_range_match": false,
-          "grade": "close"
-        },
-        "contrarian": {
-          "matched_numbers": [
-            21,
-            23
-          ],
-          "match_count": 2,
-          "odd_even_match": false,
-          "high_low_match": false,
-          "sum_range_match": false,
-          "grade": "close"
-        }
-      }
-    },
     {
       "generated_at": "2026-06-25T13:33:14.515701",
       "target_draw": 2115,
@@ -10101,6 +9926,189 @@
             "34,37は誕生日圏外",
             "連番なし（人が選ぶパターンを回避）",
             "キリ番なし"
+          ]
+        }
+      },
+      "checked": true,
+      "actual": [
+        5,
+        15,
+        21,
+        27,
+        36,
+        40
+      ],
+      "results": {
+        "hot_pursuit": {
+          "matched_numbers": [
+            40
+          ],
+          "match_count": 1,
+          "odd_even_match": false,
+          "high_low_match": true,
+          "sum_range_match": true,
+          "grade": "miss"
+        },
+        "cold_rebound": {
+          "matched_numbers": [],
+          "match_count": 0,
+          "odd_even_match": false,
+          "high_low_match": false,
+          "sum_range_match": false,
+          "grade": "miss"
+        },
+        "balanced": {
+          "matched_numbers": [
+            15,
+            21
+          ],
+          "match_count": 2,
+          "odd_even_match": false,
+          "high_low_match": true,
+          "sum_range_match": true,
+          "grade": "close"
+        },
+        "center_cluster": {
+          "matched_numbers": [
+            15
+          ],
+          "match_count": 1,
+          "odd_even_match": false,
+          "high_low_match": true,
+          "sum_range_match": true,
+          "grade": "miss"
+        },
+        "wildcard": {
+          "matched_numbers": [],
+          "match_count": 0,
+          "odd_even_match": true,
+          "high_low_match": false,
+          "sum_range_match": true,
+          "grade": "miss"
+        },
+        "contrarian": {
+          "matched_numbers": [],
+          "match_count": 0,
+          "odd_even_match": true,
+          "high_low_match": true,
+          "sum_range_match": false,
+          "grade": "miss"
+        }
+      }
+    },
+    {
+      "generated_at": "2026-12-15T08:48:50.272334",
+      "target_draw": 2164,
+      "based_on_draw": 2163,
+      "based_on_date": "2026-12-14",
+      "themes": {
+        "hot_pursuit": {
+          "numbers": [
+            6,
+            15,
+            21,
+            23,
+            36,
+            40
+          ],
+          "total": 141,
+          "score": 60.74,
+          "reasons": [
+            "15,21,23,40は直近ホット",
+            "6は出遅れ反発",
+            "15,21,36,40は前回引っ張り",
+            "奇偶バランス3:3",
+            "合計値が最適帯"
+          ]
+        },
+        "cold_rebound": {
+          "numbers": [
+            6,
+            16,
+            17,
+            18,
+            31,
+            37
+          ],
+          "total": 125,
+          "score": 63.53,
+          "reasons": [
+            "6,16,17,31は出遅れ反発",
+            "奇偶バランス3:3",
+            "合計値が最適帯"
+          ]
+        },
+        "balanced": {
+          "numbers": [
+            6,
+            13,
+            15,
+            23,
+            37,
+            40
+          ],
+          "total": 134,
+          "score": 51.24,
+          "reasons": [
+            "15,23,40は直近ホット",
+            "6は出遅れ反発",
+            "15,40は前回引っ張り",
+            "合計値が最適帯"
+          ]
+        },
+        "center_cluster": {
+          "numbers": [
+            6,
+            11,
+            15,
+            21,
+            37,
+            40
+          ],
+          "total": 130,
+          "score": 79.16,
+          "reasons": [
+            "11,15,21,40は直近ホット",
+            "6は出遅れ反発",
+            "15,21,40は前回引っ張り",
+            "合計値が最適帯"
+          ]
+        },
+        "wildcard": {
+          "numbers": [
+            6,
+            11,
+            19,
+            21,
+            31,
+            40
+          ],
+          "total": 128,
+          "score": 55.71,
+          "reasons": [
+            "11,21,40は直近ホット",
+            "6,19,31は出遅れ反発",
+            "21,40は前回引っ張り",
+            "合計値が最適帯"
+          ]
+        },
+        "contrarian": {
+          "numbers": [
+            4,
+            8,
+            20,
+            23,
+            33,
+            43
+          ],
+          "total": 131,
+          "score": 35.95,
+          "reasons": [
+            "23は直近ホット",
+            "奇偶バランス3:3",
+            "合計値が最適帯",
+            "33,43は誕生日圏外",
+            "連番なし（人が選ぶパターンを回避）"
           ]
         }
       },
