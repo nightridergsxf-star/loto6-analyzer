@@ -6,46 +6,30 @@
     "pick_count": 6,
     "bonus_count": 1,
     "low_high_split": 21,
-    "generated_at": "2026-12-15T08:48:50.272334",
-    "total_draws": 2163,
+    "generated_at": "2026-12-17T17:16:14.507296",
+    "total_draws": 2164,
     "latest_draw": {
-      "number": 2163,
-      "date": "2026-12-14",
+      "number": 2164,
+      "date": "2026-12-17",
       "numbers": [
-        5,
-        15,
-        21,
+        1,
+        22,
         27,
-        36,
-        40
+        28,
+        29,
+        35
       ],
-      "bonus": 38,
+      "bonus": 11,
       "bonuses": [
-        38
+        11
       ]
     },
     "date_range": {
       "from": "2000-10-05",
-      "to": "2026-12-14"
+      "to": "2026-12-17"
     }
   },
   "draws": [
-    {
-      "draw": 2064,
-      "date": "2025-12-29",
-      "numbers": [
-        2,
-        7,
-        24,
-        37,
-        39,
-        41
-      ],
-      "bonus": 3,
-      "bonuses": [
-        3
-      ]
-    },
     {
       "draw": 2065,
       "date": "2026-01-05",
@@ -1628,6 +1612,22 @@
       "bonus": 38,
       "bonuses": [
         38
+      ]
+    },
+    {
+      "draw": 2164,
+      "date": "2026-12-17",
+      "numbers": [
+        1,
+        22,
+        27,
+        28,
+        29,
+        35
+      ],
+      "bonus": 11,
+      "bonuses": [
+        11
       ]
     }
   ]
